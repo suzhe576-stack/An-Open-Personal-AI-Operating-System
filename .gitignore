@@ -1,0 +1,29 @@
+# ---- Python ----
+server/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- 服务端运行态（含设备状态与历史，勿上传）----
+server/desk_hub_state.json
+server/voice_commands.json
+server/away-jobs/
+server/.env
+
+# ---- Android 构建产物 ----
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/.idea/
+*.iml
+
+# ---- GitHub / macOS ----
+.github/
+.DS_Store
+.idea/
+.vscode/
+
+# ---- 大文件与打包产物（按需上传，默认忽略）----
+dist/*.apk
+*.zip
