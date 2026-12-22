@@ -27,3 +27,4 @@ android/.idea/
 # ---- 大文件与打包产物（按需上传，默认忽略）----
 dist/*.apk
 *.zip
+*.onnx

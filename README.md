@@ -113,6 +113,9 @@ curl -s -X POST http://电脑IP:8787/handoff/inject \
 
 工程是标准 Gradle 项目（AGP 8.5.2 / Gradle 8.7 / Kotlin 1.9.24 / compileSdk 34 / minSdk 26）。
 
+> **先下载离线语音识别模型**：仓库不附带 47 MB 的 `.onnx` 权重，编译前执行
+> `bash android/scripts/download-asr-model.sh`（从 k2-fsa/sherpa-onnx 官方发布包解压所需文件）。
+
 **方式 A（推荐）：Android Studio**
 1. 安装 Android Studio（含 JDK 17）与 Android SDK Platform 34。
 2. `File → Open` 选择 `desk-hub-v1/android`，等待 Gradle Sync。
