@@ -133,3 +133,7 @@ Personal OS 计划采用模块化架构：
 - **个人使用 / 研究 / 修改**：免费，无需申请，按 [`LICENSE`](LICENSE) 第 2 条执行。
 - **商业使用 / 授权 / 合作**：须书面授权，[发送邮件至 suzhe576@gmail.com](mailto:suzhe576@gmail.com?subject=%E3%80%90Personal%20OS%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2%E3%80%91)，请在邮件中说明使用主体、场景、规模与预期期限。
 - **问题反馈 / 权利主张**：同样通过上述邮箱联系。
+
+---
+
+[English version / 英文版](VISION.en.md)
