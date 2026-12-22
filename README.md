@@ -1,15 +1,24 @@
-# Desk Hub V1 — 桌面协调中枢（红米 Note 8 原型）
+# Desk Hub V1 — Personal OS 初代原型
+
+> **Personal OS · An Open Personal AI Operating System · 让每个人拥有自己的 AI 操作系统。**
+> 本仓库是 Personal OS 愿景的初代验证原型。完整愿景、理念与未来规划见 [`VISION.md`](VISION.md)。
 
 放在书桌上的克制型协调终端：感知人在不在、同步任务断点、回座时用极短语音交接，平时退后不打扰。
 
+**仓库描述（可直接填入 GitHub 仓库 About 栏）：**
+
+> Personal OS 初代原型：用一台旧 Android 手机做个人 AI 中枢，本地小模型理解意图、跨设备派发任务给电脑 Agent 执行并语音回传。source-available：个人免费，商用需授权。
+
 > **许可与商用**：本项目是 source-available（源码可见）项目，**不是开源软件**。
-> 个人 / 非商业使用免费；商业使用须书面授权（联系 suzhe576@gmail.com）。
+> 个人 / 非商业使用免费；商业使用须书面授权（联系 [suzhe576@gmail.com](mailto:suzhe576@gmail.com?subject=%E3%80%90Personal%20OS%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2%E3%80%91)）。
+> **授权咨询入口**：[发送邮件申请商用授权](mailto:suzhe576@gmail.com?subject=%E3%80%90Personal%20OS%20%E5%95%86%E4%B8%9A%E6%8E%88%E6%9D%83%E5%92%A8%E8%AF%A2%E3%80%91)，请说明使用主体、场景、规模与期限。个人使用与问题反馈也走同一邮箱。
 > 详见根目录 [`LICENSE`](LICENSE) 与 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)。
 > 本公开版本使用手机系统自带 TTS 引擎，不包含任何远程语音合成功能或第三方音色资产。
 
 ```
 desk-hub-v1/
 ├── README.md                     ← 本文件：结构、启动、联调、验收
+├── VISION.md                     ← Personal OS 愿景：理念、现状、未来与贡献者
 ├── LICENSE                       ← 个人免费 / 商用授权协议（source-available）
 ├── THIRD_PARTY_NOTICES.md        ← 第三方依赖许可声明
 ├── .gitignore                    ← 排除运行态/构建产物/敏感数据
